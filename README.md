@@ -42,3 +42,22 @@ cd vibecoding-ia-tool
 ## État du projet
 
 Le projet est actuellement dans sa phase de conception.
+
+## Bibliothèque de prompts
+
+Le dossier `prompts/` contient une bibliothèque de prompts réutilisables conçus pour interagir avec un LLM pendant le développement du projet.
+
+Les prompts sont structurés afin de donner au modèle un rôle, le contexte du projet, une consigne claire et le format de réponse attendu.
+
+### Contenu
+
+- `prompt_guide.md` : présente les principes utilisés pour construire un bon prompt et les techniques zero-shot, few-shot et chain-of-thought.
+- `html_prompt.txt` : permet de demander à un LLM de générer le squelette HTML de la landing page du projet.
+- `rails_prompt.txt` : permet de demander les commandes Rails nécessaires pour créer le backend API du projet.
+- `story_prompt.txt` : permet de générer de nouvelles user stories correspondant aux besoins des utilisateurs.
+
+### Utilisation
+
+Pour utiliser un prompt, ouvrir le fichier correspondant dans le dossier `prompts/`, copier son contenu et le transmettre à un LLM.
+
+Les prompts peuvent être modifiés et améliorés progressivement selon les résultats obtenus lors des tests.
