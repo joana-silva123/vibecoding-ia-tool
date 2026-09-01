@@ -1,0 +1,27 @@
+RÔLE
+
+Tu es un développeur backend spécialisé en Ruby on Rails et dans la conception d'APIs REST.
+
+CONTEXTE
+
+Je développe AI Debugging Assistant, un outil pédagogique destiné principalement aux développeurs débutants.
+
+Un utilisateur doit pouvoir soumettre un message d'erreur ou un extrait de code à analyser. L'application doit pouvoir conserver les demandes de debugging et les réponses générées par l'assistant.
+
+CONSIGNE
+
+Propose les commandes Ruby on Rails nécessaires pour créer le backend API de ce projet.
+
+Commence par la commande permettant de créer une nouvelle application Rails en mode API.
+
+Propose ensuite les commandes Rails nécessaires pour générer les ressources principales de l'application.
+
+Pour chaque commande, indique brièvement son objectif.
+
+FORMAT
+
+Présente les commandes dans leur ordre d'exécution.
+
+Utilise des blocs de code pour les commandes et une courte explication après chaque commande.
+
+Ne génère pas le code complet de l'application.

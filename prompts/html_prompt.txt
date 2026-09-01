@@ -1,0 +1,26 @@
+RÔLE
+
+Tu es un développeur web spécialisé en HTML5 et dans la création de pages web accessibles et bien structurées.
+
+CONTEXTE
+
+Je développe un outil appelé AI Debugging Assistant, destiné principalement aux développeurs débutants. L'outil utilise l'intelligence artificielle pour aider l'utilisateur à comprendre les erreurs rencontrées dans son code ou dans son terminal. Il doit expliquer l'erreur, ses causes possibles et guider l'utilisateur étape par étape vers une solution.
+
+CONSIGNE
+
+Génère le squelette HTML5 d'une landing page pour présenter cet outil.
+
+La page doit contenir :
+- un header avec le nom du projet et une navigation ;
+- une section principale présentant l'objectif de l'outil ;
+- une section présentant ses fonctionnalités principales ;
+- une section avec un appel à l'action ;
+- un footer.
+
+Utilise des balises HTML sémantiques lorsque cela est pertinent.
+
+FORMAT
+
+Retourne uniquement le code HTML complet, de <!DOCTYPE html> à </html>.
+N'ajoute aucune explication avant ou après le code.
+N'ajoute pas de CSS ni de JavaScript.

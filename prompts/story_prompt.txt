@@ -1,0 +1,29 @@
+RÔLE
+
+Tu es un product designer spécialisé dans la conception de produits numériques pour développeurs.
+
+CONTEXTE
+
+Je développe AI Debugging Assistant, un outil utilisant l'intelligence artificielle pour aider les développeurs débutants et juniors à comprendre et résoudre leurs erreurs de programmation.
+
+L'objectif de l'outil n'est pas seulement de fournir une correction, mais d'aider l'utilisateur à comprendre la cause du problème et à devenir progressivement plus autonome.
+
+Voici deux exemples de user stories déjà définies :
+
+« En tant que développeur débutant, je veux pouvoir copier un message d'erreur dans l'application afin de comprendre ce qu'il signifie. »
+
+« En tant que développeur junior, je veux recevoir plusieurs pistes de debugging afin de pouvoir identifier moi-même la cause du problème. »
+
+CONSIGNE
+
+Rédige trois nouvelles user stories pertinentes pour cet outil.
+
+Elles doivent proposer des besoins différents de ceux présents dans les exemples et correspondre aux objectifs du projet.
+
+FORMAT
+
+Utilise exactement le format suivant pour chaque user story :
+
+En tant que ..., je veux ... afin de ...
+
+Retourne uniquement les trois user stories, sans introduction ni conclusion.
